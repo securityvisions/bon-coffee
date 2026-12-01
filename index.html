@@ -329,12 +329,14 @@
       padding: 4px 0 18px;
     }
     .etching-hero img {
-      width: 190px;
+      width: 196px;
       height: auto;
       display: block;
       margin: 0 auto 8px;
       mix-blend-mode: multiply;
-      filter: contrast(1.04);
+      filter: contrast(1.1) brightness(1.03);
+      -webkit-mask-image: radial-gradient(ellipse 66% 66% at 50% 50%, #000 56%, transparent 98%);
+      mask-image: radial-gradient(ellipse 66% 66% at 50% 50%, #000 56%, transparent 98%);
     }
     .archival-title {
       font-family: var(--font-disp);
